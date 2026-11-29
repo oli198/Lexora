@@ -1,0 +1,288 @@
+CRITICAL - 2026-06-03 06:28:04 --> Error: Class "App\Models\EtudiantModel" not found
+[Method: GET, Route: import]
+in APPPATH/Controllers/ImportController.php on line 13.
+ 1 SYSTEMPATH/CodeIgniter.php(921): App\Controllers\ImportController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+CRITICAL - 2026-06-03 06:31:09 --> Error: Class "App\Models\EtudiantModel" not found
+[Method: GET, Route: import]
+in APPPATH/Controllers/ImportController.php on line 13.
+ 1 SYSTEMPATH/CodeIgniter.php(921): App\Controllers\ImportController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+CRITICAL - 2026-06-03 06:32:06 --> Error: Class "App\Models\EtudiantModel" not found
+[Method: GET, Route: import]
+in APPPATH/Controllers/ImportController.php on line 13.
+ 1 SYSTEMPATH/CodeIgniter.php(921): App\Controllers\ImportController->__construct()
+ 2 SYSTEMPATH/CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+ERROR - 2026-06-03 07:25:49 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#11 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#11 {main}
+CRITICAL - 2026-06-03 07:25:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: POST, Route: import/upload]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+ 4 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 5 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+ERROR - 2026-06-03 07:26:49 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#11 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#11 {main}
+CRITICAL - 2026-06-03 07:26:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: POST, Route: import/upload]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+ 4 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 5 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+ERROR - 2026-06-03 07:27:01 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#11 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#11 {main}
+CRITICAL - 2026-06-03 07:27:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: POST, Route: import/upload]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 3 APPPATH/Controllers/ImportController.php(80): CodeIgniter\Database\BaseBuilder->insert()
+ 4 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 5 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+ERROR - 2026-06-03 07:28:48 --> Error connecting to the database: mysqli_sql_exception: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php(201): mysqli->real_connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/BaseModel.php(899): CodeIgniter\Model->doInsert()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Model.php(668): CodeIgniter\BaseModel->insert()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(79): CodeIgniter\Model->insert()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#11 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#13 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#14 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No such file or directory in /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+#3 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+#4 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/BaseModel.php(899): CodeIgniter\Model->doInsert()
+#5 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Model.php(668): CodeIgniter\BaseModel->insert()
+#6 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/app/Controllers/ImportController.php(79): CodeIgniter\Model->insert()
+#7 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+#8 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#9 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#10 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#13 /home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/system/rewrite.php(44): require_once('...')
+#14 {main}
+CRITICAL - 2026-06-03 07:28:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No such file or directory
+[Method: POST, Route: import/upload]
+in SYSTEMPATH/Database/BaseConnection.php on line 606.
+ 1 SYSTEMPATH/Database/BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH/Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 4 SYSTEMPATH/BaseModel.php(899): CodeIgniter\Model->doInsert()
+ 5 SYSTEMPATH/Model.php(668): CodeIgniter\BaseModel->insert()
+ 6 APPPATH/Controllers/ImportController.php(79): CodeIgniter\Model->insert()
+ 7 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 8 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+13 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+ERROR - 2026-06-03 07:52:45 --> Table 'tets_upload.etudiant' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 300.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(300): mysqli->query()
+ 2 SYSTEMPATH/Database/BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH/Database/BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH/Model.php(355): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(899): CodeIgniter\Model->doInsert()
+ 7 SYSTEMPATH/Model.php(668): CodeIgniter\BaseModel->insert()
+ 8 APPPATH/Controllers/ImportController.php(82): CodeIgniter\Model->insert()
+ 9 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+10 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+11 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+12 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+15 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+CRITICAL - 2026-06-03 08:02:50 --> Error: Class "App\Controllers\Exception" not found
+[Method: POST, Route: import/upload]
+in APPPATH/Controllers/ImportController.php on line 71.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+CRITICAL - 2026-06-03 08:27:13 --> TypeError: App\Controllers\ImportController::buildInsertData(): Return value must be of type ?array, string returned
+[Method: POST, Route: import/upload]
+in APPPATH/Controllers/ImportController.php on line 157.
+ 1 APPPATH/Controllers/ImportController.php(98): App\Controllers\ImportController->buildInsertData()
+ 2 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 3 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+CRITICAL - 2026-06-03 08:28:52 --> TypeError: App\Controllers\ImportController::buildInsertData(): Return value must be of type ?array, string returned
+[Method: POST, Route: import/upload]
+in APPPATH/Controllers/ImportController.php on line 157.
+ 1 APPPATH/Controllers/ImportController.php(98): App\Controllers\ImportController->buildInsertData()
+ 2 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 3 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+CRITICAL - 2026-06-03 08:47:00 --> ErrorException: Undefined variable $lineNumber
+[Method: POST, Route: import/upload]
+in APPPATH/Controllers/ImportController.php on line 164.
+ 1 APPPATH/Controllers/ImportController.php(164): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/ImportController.php(98): App\Controllers\ImportController->buildInsertData()
+ 3 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 4 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 6 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 9 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
+CRITICAL - 2026-06-03 08:47:12 --> ErrorException: Undefined variable $lineNumber
+[Method: POST, Route: import/upload]
+in APPPATH/Controllers/ImportController.php on line 164.
+ 1 APPPATH/Controllers/ImportController.php(164): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 APPPATH/Controllers/ImportController.php(98): App\Controllers\ImportController->buildInsertData()
+ 3 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ImportController->upload()
+ 4 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 6 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 8 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 9 SYSTEMPATH/rewrite.php(44): require_once('/home/ubuntu/Documents/S4/Mr_Rojo/UPload/codeigniter4-framework-b3359be/public/index.php')
