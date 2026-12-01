@@ -1,0 +1,14 @@
+ECRAN ECHEANCES (proposition pour O9) - fichiers NOUVEAUX uniquement
+
+Copier dans le projet, en gardant les dossiers :
+  app/Config/Routes/echeances.php
+  app/Controllers/Echeances/EcheanceController.php
+  app/Libraries/Notifications/GenerateurNotifications.php
+  app/Views/echeances/index.php
+  public/assets/css/echeances.css
+
+Ajouter UNE ligne dans app/Config/Routes.php, a la suite des autres require :
+  require APPPATH . 'Config/Routes/echeances.php';
+
+Page : http://localhost:8080/dossiers/1/echeances   (connecte en utilisateur@lexora.local)
+Cree une echeance -> si la date est dans 30 jours (ou depassee), la notification apparait tout de suite sur /notifications.

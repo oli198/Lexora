@@ -22,6 +22,7 @@ $messagesVides = [
             <p class="eyebrow">Alertes et rappels</p>
             <h1>Notifications</h1>
             <p class="page-intro">Échéances, documents manquants et autres alertes concernant vos dossiers.</p>
+            <p><a href="<?= site_url('notifications/preferences') ?>">⚙ Mes préférences de notification</a></p>
         </div>
         <?php if ($totaux['non_lues'] > 0): ?>
             <form method="post" action="<?= site_url('notifications/tout-lire') ?>">
@@ -69,7 +70,7 @@ $messagesVides = [
                     <span class="notif__icone" aria-hidden="true"><?= esc($type['icone']) ?></span>
                     <div class="notif__corps">
                         <p class="notif__type"><?= esc($type['libelle']) ?></p>
-                        <h2 class="notif__titre"><?= esc($notification['titre']) ?></h2>
+                        <h2 class="notif__titre"><a class="text-link" href="<?= site_url('notifications/' . (int) $notification['id']) ?>"><?= esc($notification['titre']) ?></a></h2>
                         <p class="notif__message"><?= esc($notification['message']) ?></p>
                         <p class="notif__meta">
                             <?php if ($date !== null): ?>

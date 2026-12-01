@@ -1,0 +1,92 @@
+/* Module Échéances. Réutilise les variables de lexora.css sans le modifier. */
+
+.echeance-formulaire {
+    margin: 1rem 0 1.5rem;
+}
+
+.echeance-formulaire h2 {
+    margin-top: 0;
+    font-size: 1.1rem;
+}
+
+.echeance-aide {
+    margin: .25rem 0 0;
+    color: var(--muted, #748097);
+    font-size: .82rem;
+}
+
+.echeance-tableau {
+    overflow-x: auto;
+    border: 1px solid var(--line, #e8ebf2);
+    border-radius: 13px;
+    background: var(--surface, #fff);
+}
+
+.echeance-tableau table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .88rem;
+}
+
+.echeance-tableau th,
+.echeance-tableau td {
+    padding: .75rem 1rem;
+    border-bottom: 1px solid var(--line, #e8ebf2);
+    text-align: left;
+    vertical-align: top;
+}
+
+.echeance-tableau th {
+    color: var(--muted, #748097);
+    font-size: .72rem;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.echeance-tableau tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.echeance-tableau small {
+    color: var(--muted, #748097);
+}
+
+.echeance-statut {
+    display: inline-block;
+    padding: .25rem .6rem;
+    border: 1px solid var(--line, #e8ebf2);
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.echeance-statut--a_venir,
+.echeance-statut--notifiee {
+    background: #eef2ff;
+    color: #2f4aa8;
+}
+
+.echeance-statut--depassee {
+    background: #fff4e5;
+    color: #9a5b00;
+}
+
+.echeance-statut--realisee {
+    background: #eef7f1;
+    color: #2d6a43;
+}
+
+.echeance-statut--annulee {
+    background: #f4f5f8;
+    color: #69758b;
+}
+
+.visually-hidden-echeance {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}

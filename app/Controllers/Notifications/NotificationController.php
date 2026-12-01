@@ -40,6 +40,26 @@ class NotificationController extends BaseController
         ]);
     }
 
+    /** Ouvre une notification : la marque comme lue puis mène à l'élément concerné. */
+    public function ouvrir(int $id)
+    {
+        $userId       = (int) auth()->id();
+        $model        = new NotificationModel();
+        $notification = $model->trouverPourUtilisateur($id, $userId);
+        if ($notification === null) {
+            throw PageNotFoundException::forPageNotFound();
+        }
+
+        $model->marquerLue($id, $userId);
+
+        if (! empty($notification['dossier_id'])) {
+            $suite = ! empty($notification['echeance_id']) ? 'echeances' : '';
+            return redirect()->to(site_url('dossiers/' . (int) $notification['dossier_id'] . ($suite !== '' ? '/' . $suite : '')));
+        }
+
+        return redirect()->to(site_url('notifications'));
+    }
+
     public function marquerLue(int $id)
     {
         $userId = (int) auth()->id();

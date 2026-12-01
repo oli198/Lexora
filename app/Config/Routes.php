@@ -11,6 +11,7 @@ auth()->routes($routes, ['except' => ['register']]);
 
 require APPPATH . 'Config/Routes/pages.php';
 require APPPATH . 'Config/Routes/notifications.php';
+require APPPATH . 'Config/Routes/echeances.php';
 
 $routes->get('/sante', 'Sante::index');
 $routes->group('', ['filter' => 'session'], static function ($routes): void {
