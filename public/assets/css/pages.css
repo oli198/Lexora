@@ -1,0 +1,93 @@
+.info-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.info-nav a {
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    color: #14213d;
+    padding: 0.55rem 0.9rem;
+    text-decoration: none;
+}
+
+.info-nav a[aria-current="page"] {
+    background: #14213d;
+    border-color: #14213d;
+    color: #fff;
+}
+
+.info-page {
+    max-width: 52rem;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.info-page h1 {
+    margin-top: 0;
+}
+
+.info-page h2 {
+    margin-top: 1.75rem;
+}
+
+.info-page p,
+.info-page li {
+    line-height: 1.7;
+}
+
+.eyebrow {
+    color: #52627a;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.limits-list,
+.journey-list {
+    padding-left: 1.4rem;
+}
+
+.limits-list li,
+.journey-list li {
+    margin: 0 0 1rem;
+}
+
+.journey-list h2 {
+    font-size: 1.1rem;
+    margin: 0 0 0.35rem;
+}
+
+.journey-list p {
+    margin: 0;
+}
+
+.info-callout {
+    background: #f1f5f9;
+    border-left: 4px solid #2563eb;
+    border-radius: 0.25rem;
+    margin-top: 1.75rem;
+    padding: 1rem;
+}
+
+@media (max-width: 40rem) {
+    .site-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .site-header nav {
+        flex-wrap: wrap;
+        gap: 0.65rem 1rem;
+    }
+
+    .container {
+        margin: 1rem auto;
+    }
+}

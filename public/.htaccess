@@ -1,6 +1,29 @@
 # Disable directory browsing
 Options -Indexes
 
+# Keep the server-side limits aligned with the 100 MiB application upload cap.
+<IfModule mod_php.c>
+	php_value upload_max_filesize 100M
+	php_value post_max_size 110M
+	php_value max_input_time 180
+	php_value max_execution_time 180
+</IfModule>
+<IfModule php_module>
+	php_value upload_max_filesize 100M
+	php_value post_max_size 110M
+	php_value max_input_time 180
+	php_value max_execution_time 180
+</IfModule>
+<IfModule mod_php8.c>
+	php_value upload_max_filesize 100M
+	php_value post_max_size 110M
+	php_value max_input_time 180
+	php_value max_execution_time 180
+</IfModule>
+<Files ".user.ini">
+	Require all denied
+</Files>
+
 # ----------------------------------------------------------------------
 # Rewrite engine
 # ----------------------------------------------------------------------
