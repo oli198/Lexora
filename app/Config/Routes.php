@@ -10,6 +10,7 @@ helper(['auth', 'setting']);
 auth()->routes($routes, ['except' => ['register']]);
 
 require APPPATH . 'Config/Routes/pages.php';
+require APPPATH . 'Config/Routes/notifications.php';
 
 $routes->get('/sante', 'Sante::index');
 $routes->group('', ['filter' => 'session'], static function ($routes): void {
