@@ -29,6 +29,9 @@ class AuthGroups extends ShieldAuthGroups
         'dossiers.create'    => 'Créer et modifier ses dossiers.',
         'juridique.review'   => 'Réaliser les revues juridiques.',
         'consentements.manage' => 'Gérer ses propres consentements.',
+        'referentiels.gerer' => 'Gérer les référentiels de la plateforme.',
+        'journal.consulter'  => 'Consulter le journal d’audit.',
+        'utilisateurs.gerer' => 'Gérer les comptes utilisateurs.',
     ];
 
     public array $matrix = [

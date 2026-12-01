@@ -4,6 +4,7 @@ namespace App\Controllers;
 
 use App\Libraries\AccesDossier;
 use App\Libraries\Audit;
+use App\Libraries\LectureDiagnostic;
 use CodeIgniter\Exceptions\PageNotFoundException;
 use Dompdf\Dompdf;
 use Dompdf\Options;
@@ -82,6 +83,7 @@ class Rapports extends BaseController
             'dossier' => $dossier,
             'diagnostic' => $diagnostic,
             'risques' => $risques,
+            'regles' => (new LectureDiagnostic($db))->chargerRegles($diagnosticId),
             'recommandations' => $recommandations,
             'manquants' => $manquants,
             'validation' => $validation,

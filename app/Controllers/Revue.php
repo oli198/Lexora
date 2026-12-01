@@ -6,6 +6,7 @@ use App\Libraries\AccesDossier;
 use App\Libraries\Audit;
 use CodeIgniter\Exceptions\PageNotFoundException;
 use RuntimeException;
+use Throwable;
 
 class Revue extends BaseController
 {
@@ -82,15 +83,28 @@ class Revue extends BaseController
             return redirect()->back()->with('error', 'Un consentement actif au partage avec un juriste est requis.');
         }
 
-        if (! $db->table('diagnostic_motifs_revue')->ignore(true)->insert([
-            'diagnostic_id' => $diagnosticId,
-            'motif' => 'demande_utilisateur',
-        ])) {
-            throw new RuntimeException('La demande de revue n’a pas pu être enregistrée.');
+        $db->transException(true)->transBegin();
+        try {
+            if (! $db->table('diagnostic_motifs_revue')->ignore(true)->insert([
+                'diagnostic_id' => $diagnosticId,
+                'motif' => 'demande_utilisateur',
+            ])) {
+                throw new RuntimeException('La demande de revue n’a pas pu être enregistrée.');
+            }
+            if (! $db->table('diagnostics')->where('id', $diagnosticId)->update([
+                'revue_requise' => 1,
+                'updated_at' => date('Y-m-d H:i:s'),
+            ])) {
+                throw new RuntimeException('Le diagnostic n’a pas pu être marqué comme nécessitant une revue.');
+            }
+            (new Audit($db))->enregistrer('revue_demandee', 'diagnostic', $diagnosticId, $dossierId, null, [
+                'motif' => 'demande_utilisateur',
+            ]);
+            $db->transCommit();
+        } catch (Throwable $e) {
+            $db->transRollback();
+            throw $e;
         }
-        (new Audit())->enregistrer('revue_demandee', 'diagnostic', $diagnosticId, $dossierId, null, [
-            'motif' => 'demande_utilisateur',
-        ]);
 
         return redirect()->back()->with('success', 'Demande de revue enregistrée.');
     }

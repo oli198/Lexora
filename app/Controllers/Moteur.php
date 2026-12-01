@@ -4,6 +4,7 @@ namespace App\Controllers;
 
 use App\Libraries\AccesDossier;
 use App\Libraries\Moteur\Completude;
+use App\Libraries\Moteur\GenerateurDiagnostic;
 use CodeIgniter\Exceptions\PageNotFoundException;
 
 class Moteur extends BaseController
@@ -16,11 +17,22 @@ class Moteur extends BaseController
         }
 
         $resultat = (new Completude())->calculer($dossierId);
+        $famillesActifs = db_connect()->table('actifs')
+            ->select('categories_actifs.famille')
+            ->join('categories_actifs', 'categories_actifs.id = actifs.categorie_id')
+            ->where(['actifs.dossier_id' => $dossierId, 'actifs.deleted_at' => null])
+            ->groupBy('categories_actifs.famille')
+            ->get()
+            ->getResultArray();
 
         return view('moteur/completude', [
             'title' => 'Complétude du dossier',
             'dossier' => $dossier,
             'resultat' => $resultat,
+            'diagnosticDisponible' => (new GenerateurDiagnostic())->estDisponible(
+                (int) $dossier['juridiction_id'],
+                array_column($famillesActifs, 'famille'),
+            ),
         ]);
     }
 

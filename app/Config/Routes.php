@@ -10,10 +10,16 @@ helper(['auth', 'setting']);
 auth()->routes($routes, ['except' => ['register']]);
 
 require APPPATH . 'Config/Routes/pages.php';
+require APPPATH . 'Config/Routes/notifications.php';
+require APPPATH . 'Config/Routes/bibliotheque.php';
+require APPPATH . 'Config/Routes/profil.php';
+require APPPATH . 'Config/Routes/referentiels.php';
+require APPPATH . 'Config/Routes/administration.php';
 
 $routes->get('/sante', 'Sante::index');
 $routes->group('', ['filter' => 'session'], static function ($routes): void {
     $routes->get('/', 'Home::index');
+    $routes->get('tableau-de-bord', 'Tableau\TableauController::index');
     $routes->get('assistant', 'Assistant::index');
     $routes->get('assistant/(:num)', 'Assistant::index/$1');
     $routes->get('dossiers', 'Dossiers::index');
@@ -26,6 +32,7 @@ $routes->group('', ['filter' => 'session'], static function ($routes): void {
     $routes->get('dossiers/(:num)/completude', 'Moteur::completude/$1');
     $routes->post('dossiers/(:num)/completude', 'Moteur::evaluerCompletude/$1', ['filter' => 'csrf']);
     $routes->get('dossiers/(:num)/diagnostics', 'Diagnostics::index/$1');
+    $routes->post('dossiers/(:num)/diagnostics', 'Diagnostics::generer/$1', ['filter' => 'csrf']);
     $routes->get('dossiers/(:num)/diagnostics/(:num)', 'Diagnostics::show/$1/$2');
     $routes->get('dossiers/(:num)/documents', 'Documents::index/$1');
     $routes->post('dossiers/(:num)/documents', 'Documents::televerser/$1', ['filter' => 'csrf']);

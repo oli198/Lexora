@@ -25,6 +25,19 @@
         <?php foreach ($avertissements as $avertissement): ?><p class="warning"><?= esc($avertissement) ?></p><?php endforeach ?>
     <?php endif ?>
 
+    <h2>Règles et sources</h2>
+    <?php if ($regles === []): ?><p>Aucune règle déclenchée ou indéterminée.</p><?php else: ?>
+        <?php foreach ($regles as $regle): ?>
+            <h3><?= esc($regle['code']) ?> — <?= esc($regle['intitule']) ?> (version <?= esc($regle['numero_version']) ?>)<?= $regle['actif_nom'] ? ' · ' . esc($regle['actif_nom']) : '' ?></h3>
+            <p><?= esc($regle['resultat']) ?> — <?= esc($regle['justification']) ?></p>
+            <?php if ($regle['sources'] === []): ?><p class="warning">Aucune source associée à cette version de règle.</p><?php else: ?>
+                <ul><?php foreach ($regle['sources'] as $source): ?>
+                    <li><?= esc($source['texte_intitule']) ?><?= $source['version_label'] ? ' (' . esc($source['version_label']) . ')' : '' ?> — article <?= esc($source['numero']) ?><?= $source['article_intitule'] ? ', ' . esc($source['article_intitule']) : '' ?> · vérification <?= esc($source['article_verification']) ?>/<?= esc($source['texte_verification']) ?> · vigueur <?= esc($source['statut_vigueur']) ?><?= $source['reference_jo'] ? ' · JO ' . esc($source['reference_jo']) : '' ?></li>
+                <?php endforeach ?></ul>
+            <?php endif ?>
+        <?php endforeach ?>
+    <?php endif ?>
+
     <h2>Risques</h2>
     <?php if ($risques === []): ?><p>Aucun risque enregistré.</p><?php else: ?>
         <table><thead><tr><th>Catégorie</th><th>Niveau</th><th>Probabilité</th><th>Impact</th><th>Motif</th></tr></thead><tbody>
