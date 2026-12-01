@@ -35,7 +35,16 @@ class AuthGroups extends ShieldAuthGroups
     ];
 
     public array $matrix = [
-        'admin' => ['*'],
+        'admin' => [
+            'admin.access',
+            'dossiers.read',
+            'dossiers.create',
+            'juridique.review',
+            'consentements.manage',
+            'referentiels.gerer',
+            'journal.consulter',
+            'utilisateurs.gerer',
+        ],
         'juriste' => [
             'dossiers.read',
             'juridique.review',

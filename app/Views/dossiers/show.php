@@ -17,6 +17,7 @@
         <a href="<?= site_url("dossiers/{$dossier['id']}/consentements") ?>"><span class="dossier-tool__icon">C</span><span><strong>Consentements</strong><small>Préférences de partage</small></span><span class="dossier-tool__arrow">→</span></a>
         <a href="<?= site_url("dossiers/{$dossier['id']}/completude") ?>"><span class="dossier-tool__icon">✓</span><span><strong>Complétude</strong><small>Informations à vérifier</small></span><span class="dossier-tool__arrow">→</span></a>
         <a href="<?= site_url("dossiers/{$dossier['id']}/diagnostics") ?>"><span class="dossier-tool__icon">R</span><span><strong>Diagnostics</strong><small>Analyses disponibles</small></span><span class="dossier-tool__arrow">→</span></a>
+        <a href="<?= site_url("dossiers/{$dossier['id']}/echeances") ?>"><span class="dossier-tool__icon">É</span><span><strong>Échéances</strong><small>Dates à ne pas manquer</small></span><span class="dossier-tool__arrow">→</span></a>
         <a href="<?= site_url("dossiers/{$dossier['id']}/documents") ?>"><span class="dossier-tool__icon">D</span><span><strong>Documents et licences</strong><small>Pièces et logiciels</small></span><span class="dossier-tool__arrow">→</span></a>
     </nav>
 

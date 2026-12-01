@@ -11,6 +11,7 @@ auth()->routes($routes, ['except' => ['register']]);
 
 require APPPATH . 'Config/Routes/pages.php';
 require APPPATH . 'Config/Routes/notifications.php';
+require APPPATH . 'Config/Routes/echeances.php';
 require APPPATH . 'Config/Routes/bibliotheque.php';
 require APPPATH . 'Config/Routes/profil.php';
 require APPPATH . 'Config/Routes/referentiels.php';

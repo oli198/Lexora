@@ -34,9 +34,10 @@ class Revue extends BaseController
                     ->whereIn('statut', ['en_attente', 'acceptee'])
                     ->countAllResults() === 0;
         }));
-        $juristes = $db->table('auth_groups_users agu')
-            ->select('u.id, u.username, u.email')
+            $juristes = $db->table('auth_groups_users agu')
+            ->select('u.id, u.username, ai.secret AS email')
             ->join('users u', 'u.id = agu.user_id')
+            ->join('auth_identities ai', "ai.user_id = u.id AND ai.type = 'email_password'")
             ->where('agu.group', 'juriste')
             ->orderBy('u.username')
             ->get()

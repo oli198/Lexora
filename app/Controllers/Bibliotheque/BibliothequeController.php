@@ -34,24 +34,24 @@ class BibliothequeController extends BaseController
             $verification = '';
         }
         if ($search !== '') {
-            $builder->join('articles_juridiques a', 'a.texte_id = t.id', 'left')
+            // Recherche dans le texte, puis dans ses articles (sous-requête : pas de GROUP BY, compatible MySQL 8).
+            $articles = $db->table('articles_juridiques a')
+                ->select('a.texte_id')
                 ->groupStart()
+                ->like('a.resume', $search)
+                ->orLike('a.mots_cles', $search)
+                ->groupEnd();
+            $builder->groupStart()
                 ->like('t.intitule', $search)
                 ->orLike('t.notes', $search)
                 ->orLike('t.code', $search)
-                ->orLike('a.resume', $search)
-                ->orLike('a.mots_cles', $search)
-                ->groupEnd()
-                ->groupBy('t.id');
+                ->orWhere('t.id IN (' . $articles->getCompiledSelect() . ')', null, false)
+                ->groupEnd();
         }
 
         $page = max(1, (int) $this->request->getGet('page'));
         $perPage = 20;
-        $count = (clone $builder)
-            ->select('COUNT(DISTINCT t.id) AS total', false)
-            ->get()
-            ->getRowArray();
-        $total = (int) ($count['total'] ?? 0);
+               $total = (clone $builder)->countAllResults();
         $texts = $builder->orderBy('t.intitule', 'ASC')
             ->limit($perPage, ($page - 1) * $perPage)
             ->get()
